@@ -36,6 +36,7 @@ export const PLACEHOLDERS = {
   sleepBlendFunnelUrl: 'https://try.budgerx.com/f/teepteeps',
   motsCFunnelUrl: 'https://try.budgerx.com/f/mots-c?purchase_type=subscription',
   womensHrtFunnelUrl: 'https://try.budgerx.com/f/womens-hrt',
+  trtFunnelUrl: 'https://try.budgerx.com/f/trt1',
 } as const
 
 export const POLICY_LAST_UPDATED = 'August 31, 2026'
@@ -262,6 +263,19 @@ export const TREATMENTS: Treatment[] = [
     ctaUrl: PLACEHOLDERS.womensHrtFunnelUrl,
     category: 'hormone',
     image: '/img/product-womens-hrt.png',
+  },
+  {
+    slug: 'trt',
+    name: 'Testosterone (TRT)',
+    tagline: 'Testosterone replacement therapy for men, prescribed when clinically appropriate',
+    description:
+      'Compounded testosterone injections for men with clinically low testosterone — reviewed by an independent licensed provider and filled by a licensed U.S. pharmacy when appropriate. Billed as a 3-month supply.',
+    pageHref: '/treatments/trt',
+    ctaUrl: PLACEHOLDERS.trtFunnelUrl,
+    category: 'hormone',
+    image: '/img/product-trt.png',
+    startingPrice: 109,
+    priceLabel: 'Starting at',
   },
 ]
 

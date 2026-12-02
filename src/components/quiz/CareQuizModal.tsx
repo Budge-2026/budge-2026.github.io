@@ -42,7 +42,7 @@ const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
   {
     id: 'hormone',
     label: 'Balance my hormones',
-    hint: "Women's HRT (estradiol / progesterone cream)",
+    hint: "Testosterone (TRT) for men and Women's HRT",
   },
 ]
 
