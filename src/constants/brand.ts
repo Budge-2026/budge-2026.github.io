@@ -35,6 +35,7 @@ export const PLACEHOLDERS = {
   // No published intake yet — uses the general intake until a dedicated form exists.
   sleepBlendFunnelUrl: 'https://try.budgerx.com/f/teepteeps',
   motsCFunnelUrl: 'https://try.budgerx.com/f/mots-c?purchase_type=subscription',
+  womensHrtFunnelUrl: 'https://try.budgerx.com/f/womens-hrt',
 } as const
 
 export const POLICY_LAST_UPDATED = 'August 31, 2026'
@@ -54,7 +55,7 @@ export const POLICY_LINKS = [
   { label: 'AI Use Policy', href: '/ai-use-policy' },
 ] as const
 
-export type TreatmentCategory = 'weight-loss' | 'anti-aging' | 'recovery' | 'sleep' | 'sexual-health'
+export type TreatmentCategory = 'weight-loss' | 'anti-aging' | 'recovery' | 'sleep' | 'sexual-health' | 'hormone'
 
 export type Treatment = {
   slug: string
@@ -90,6 +91,11 @@ export const TREATMENT_SECTIONS: {
     id: 'recovery',
     title: 'Recovery',
     subtitle: 'Peptide and nutrient therapies for recovery and energy, prescribed only when a provider determines they fit.',
+  },
+  {
+    id: 'hormone',
+    title: 'Hormone Health',
+    subtitle: 'Provider-guided hormone therapy, prescribed only when a licensed provider determines it fits.',
   },
   {
     id: 'sleep',
@@ -245,6 +251,17 @@ export const TREATMENTS: Treatment[] = [
     startingPrice: 99,
     priceLabel: 'Starting at',
     image: '/img/product-candlestick-rx.png',
+  },
+  {
+    slug: 'womens-hrt',
+    name: "Women's HRT",
+    tagline: 'Compounded estradiol / progesterone cream, prescribed when clinically appropriate',
+    description:
+      'Compounded bioidentical estradiol and progesterone topical cream for women — reviewed by an independent licensed provider and filled by a licensed U.S. pharmacy when appropriate.',
+    pageHref: '/treatments/womens-hrt',
+    ctaUrl: PLACEHOLDERS.womensHrtFunnelUrl,
+    category: 'hormone',
+    image: '/img/product-womens-hrt.png',
   },
 ]
 

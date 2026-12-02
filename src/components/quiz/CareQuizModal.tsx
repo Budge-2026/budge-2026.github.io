@@ -10,6 +10,7 @@ const GOAL_BY_CATEGORY: Record<TreatmentCategory, FunnelGoal> = {
   recovery: 'peptide',
   sleep: 'sleep',
   'sexual-health': 'sexual-health',
+  hormone: 'hormone',
 }
 
 const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
@@ -37,6 +38,11 @@ const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
     id: 'sexual-health',
     label: 'Support erectile function',
     hint: 'Candlestick Rx chewable rapid-dissolving tablet',
+  },
+  {
+    id: 'hormone',
+    label: 'Balance my hormones',
+    hint: "Women's HRT (estradiol / progesterone cream)",
   },
 ]
 
