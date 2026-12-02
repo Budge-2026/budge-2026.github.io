@@ -26,7 +26,7 @@ const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
   {
     id: 'recovery',
     label: 'Recover with more energy',
-    hint: 'Sermorelin, BPC-157, and MIC + B12',
+    hint: 'Sermorelin, BPC-157, MOTS-c, and MIC + B12',
   },
   {
     id: 'sleep',

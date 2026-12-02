@@ -34,6 +34,7 @@ export const PLACEHOLDERS = {
   candlestickFunnelUrl: 'https://try.budgerx.com/f/candlestick-rx-ed-medication',
   // No published intake yet — uses the general intake until a dedicated form exists.
   sleepBlendFunnelUrl: 'https://try.budgerx.com/f/teepteeps',
+  motsCFunnelUrl: 'https://try.budgerx.com/f/mots-c?purchase_type=subscription',
 } as const
 
 export const POLICY_LAST_UPDATED = 'August 31, 2026'
@@ -194,6 +195,18 @@ export const TREATMENTS: Treatment[] = [
     category: 'recovery',
     image: '/img/product-bpc-157.png',
     startingPrice: 199,
+  },
+  {
+    slug: 'mots-c',
+    name: 'MOTS-c',
+    tagline: 'Mitochondrial peptide therapy, prescribed when clinically appropriate',
+    description:
+      'Compounded MOTS-c for energy and recovery support — reviewed by an independent licensed provider and filled by a licensed U.S. pharmacy when appropriate.',
+    pageHref: '/treatments/mots-c',
+    ctaUrl: PLACEHOLDERS.motsCFunnelUrl,
+    category: 'recovery',
+    image: '/img/product-mots-c.png',
+    startingPrice: 179,
   },
   {
     slug: 'mic-b12',

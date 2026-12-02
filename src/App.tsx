@@ -24,6 +24,7 @@ import { Sermorelin } from './pages/treatments/Sermorelin'
 import { Glutathione } from './pages/treatments/Glutathione'
 import { GhkCuCream } from './pages/treatments/GhkCuCream'
 import { Bpc157 } from './pages/treatments/Bpc157'
+import { MotsC } from './pages/treatments/MotsC'
 import { MicB12 } from './pages/treatments/MicB12'
 import { SleepBlend } from './pages/treatments/SleepBlend'
 import { CandlestickRx } from './pages/treatments/CandlestickRx'
@@ -46,6 +47,7 @@ export default function App() {
             <Route path="treatments/glutathione" element={<Glutathione />} />
             <Route path="treatments/ghk-cu-cream" element={<GhkCuCream />} />
             <Route path="treatments/bpc-157" element={<Bpc157 />} />
+            <Route path="treatments/mots-c" element={<MotsC />} />
             <Route path="treatments/mic-b12" element={<MicB12 />} />
             <Route path="treatments/sleep-blend" element={<SleepBlend />} />
             <Route path="treatments/candlestick-rx" element={<CandlestickRx />} />
