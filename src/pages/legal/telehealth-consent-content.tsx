@@ -99,8 +99,8 @@ export function TelehealthConsentContent() {
           care you are receiving so the provider can prescribe safely.
         </p>
         <p className="legal-p">
-          We do not prescribe controlled substances through the Platform. The Platform is not a
-          substitute for an ongoing relationship with a primary care physician.
+          The Platform is not a substitute for an ongoing relationship with a primary care
+          physician.
         </p>
       </section>
 

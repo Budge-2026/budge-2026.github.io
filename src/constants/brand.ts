@@ -70,7 +70,7 @@ export type Treatment = {
   vialImage?: string
   startingPrice?: number
   /** Price label — omit for a fixed monthly rate */
-  priceLabel?: 'Starting at' | 'From' | 'Price Locked'
+  priceLabel?: 'Starting at' | 'From' | 'Price Locked' | 'As low as'
 }
 
 export const TREATMENT_SECTIONS: {
@@ -258,11 +258,13 @@ export const TREATMENTS: Treatment[] = [
     name: "Women's HRT",
     tagline: 'Compounded estradiol / progesterone cream, prescribed when clinically appropriate',
     description:
-      'Compounded bioidentical estradiol and progesterone topical cream for women — reviewed by an independent licensed provider and filled by a licensed U.S. pharmacy when appropriate.',
+      'Compounded bioidentical estradiol and progesterone topical cream for women — reviewed by an independent licensed provider and filled by a licensed U.S. pharmacy when appropriate. Billed as a 3-month supply.',
     pageHref: '/treatments/womens-hrt',
     ctaUrl: PLACEHOLDERS.womensHrtFunnelUrl,
     category: 'hormone',
     image: '/img/product-womens-hrt.png',
+    startingPrice: 46.33,
+    priceLabel: 'As low as',
   },
   {
     slug: 'trt',

@@ -55,7 +55,7 @@ export function Treatments() {
             if (items.length === 0) return null
 
             return (
-              <div key={section.id} className="treatments-catalog__section">
+              <div key={section.id} id={section.id} className="treatments-catalog__section">
                 <div className="treatments-catalog__head">
                   <h2>{section.title}</h2>
                   <p>{section.subtitle}</p>

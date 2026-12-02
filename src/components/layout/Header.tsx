@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { NAV_LINKS, PLACEHOLDERS } from '../../constants/brand'
+import { NAV_LINKS, PLACEHOLDERS, TREATMENT_SECTIONS, TREATMENTS } from '../../constants/brand'
 import { withSalesPrefix } from '../../lib/funnelTracking'
 import { Logo } from '../brand/Logo'
 import { QuizCta } from '../quiz/QuizCta'
@@ -28,6 +28,10 @@ export function Header() {
     }
   }, [menuOpen])
 
+  const treatmentSections = TREATMENT_SECTIONS.filter((section) =>
+    TREATMENTS.some((t) => t.category === section.id),
+  )
+
   const headerFrom = withSalesPrefix(location.pathname, 'marketing-header')
   const topbarFrom = withSalesPrefix(location.pathname, 'marketing-topbar')
 
@@ -46,15 +50,33 @@ export function Header() {
 
           <nav className={`main-nav${menuOpen ? ' open' : ''}`} id="main-nav" aria-label="Main navigation">
             <ul>
-              {NAV_LINKS.map((link) => (
-                <li key={link.href}>
-                  {link.href.startsWith('/#') || link.href.startsWith('#') ? (
-                    <a href={link.href}>{link.label}</a>
-                  ) : (
-                    <Link to={link.href}>{link.label}</Link>
-                  )}
-                </li>
-              ))}
+              {NAV_LINKS.map((link) =>
+                link.href === '/treatments' ? (
+                  <li key={link.href} className="nav-has-dropdown">
+                    <Link to={link.href} aria-haspopup="true">
+                      {link.label}
+                      <svg className="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" />
+                      </svg>
+                    </Link>
+                    <ul className="nav-dropdown" aria-label="Treatment categories">
+                      {treatmentSections.map((section) => (
+                        <li key={section.id}>
+                          <Link to={`/treatments#${section.id}`}>{section.title}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ) : (
+                  <li key={link.href}>
+                    {link.href.startsWith('/#') || link.href.startsWith('#') ? (
+                      <a href={link.href}>{link.label}</a>
+                    ) : (
+                      <Link to={link.href}>{link.label}</Link>
+                    )}
+                  </li>
+                ),
+              )}
               <li className="nav-mobile-only">
                 <QuizCta className="btn btn-primary" from={headerFrom} onClick={() => setMenuOpen(false)}>
                   Get Started

@@ -16,7 +16,7 @@ export type TreatmentContent = {
   image?: string
   imageAlt?: string
   startingPrice?: number
-  priceLabel?: 'Starting at' | 'From' | 'Price Locked'
+  priceLabel?: 'Starting at' | 'From' | 'Price Locked' | 'As low as'
 }
 
 type TreatmentPageProps = {
