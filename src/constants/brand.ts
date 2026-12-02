@@ -24,7 +24,7 @@ export const PLACEHOLDERS = {
   domain: 'budgerx.com',
   intakeUrl: 'https://try.budgerx.com/f/br-prescription-weight-loss',
   loginUrl: 'https://try.budgerx.com',
-  glp1FunnelUrl: 'https://try.budgerx.com/f/prescription-weightloss-offer-v5',
+  glp1FunnelUrl: 'https://try.budgerx.com/f/prescription-weightloss',
   growthHormoneFunnelUrl: 'https://try.budgerx.com/f/growth-hormone',
   antiAgingFunnelUrl: 'https://try.budgerx.com/f/anti-aging',
   glutathioneFunnelUrl: 'https://try.budgerx.com/f/glutathione',
