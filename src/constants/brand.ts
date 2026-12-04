@@ -37,6 +37,7 @@ export const PLACEHOLDERS = {
   motsCFunnelUrl: 'https://try.budgerx.com/f/mots-c?purchase_type=subscription',
   womensHrtFunnelUrl: 'https://try.budgerx.com/f/womens-hrt',
   trtFunnelUrl: 'https://try.budgerx.com/f/trt1',
+  modafinilFunnelUrl: 'https://try.budgerx.com/f/modafanil',
 } as const
 
 export const POLICY_LAST_UPDATED = 'August 31, 2026'
@@ -56,7 +57,7 @@ export const POLICY_LINKS = [
   { label: 'AI Use Policy', href: '/ai-use-policy' },
 ] as const
 
-export type TreatmentCategory = 'weight-loss' | 'anti-aging' | 'recovery' | 'sleep' | 'sexual-health' | 'hormone'
+export type TreatmentCategory = 'weight-loss' | 'anti-aging' | 'recovery' | 'sleep' | 'sexual-health' | 'hormone' | 'cognitive'
 
 export type Treatment = {
   slug: string
@@ -97,6 +98,11 @@ export const TREATMENT_SECTIONS: {
     id: 'hormone',
     title: 'Hormone Health',
     subtitle: 'Provider-guided hormone therapy, prescribed only when a licensed provider determines it fits.',
+  },
+  {
+    id: 'cognitive',
+    title: 'Cognitive',
+    subtitle: 'Provider-guided therapy for wakefulness and daytime alertness, prescribed only when a licensed provider determines it fits.',
   },
   {
     id: 'sleep',
@@ -277,6 +283,19 @@ export const TREATMENTS: Treatment[] = [
     category: 'hormone',
     image: '/img/product-trt.png',
     startingPrice: 109,
+    priceLabel: 'Starting at',
+  },
+  {
+    slug: 'modafinil',
+    name: 'Modafinil',
+    tagline: 'Provider-guided therapy to promote wakefulness and daytime alertness',
+    description:
+      'Prescription modafinil to promote wakefulness in individuals with certain sleep-related conditions — reviewed by an independent licensed provider and filled by a licensed U.S. pharmacy when appropriate.',
+    pageHref: '/treatments/modafinil',
+    ctaUrl: PLACEHOLDERS.modafinilFunnelUrl,
+    category: 'cognitive',
+    image: '/img/product-modafinil.png',
+    startingPrice: 159,
     priceLabel: 'Starting at',
   },
 ]

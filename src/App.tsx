@@ -27,6 +27,7 @@ import { Bpc157 } from './pages/treatments/Bpc157'
 import { MotsC } from './pages/treatments/MotsC'
 import { WomensHrt } from './pages/treatments/WomensHrt'
 import { Trt } from './pages/treatments/Trt'
+import { Modafinil } from './pages/treatments/Modafinil'
 import { MicB12 } from './pages/treatments/MicB12'
 import { SleepBlend } from './pages/treatments/SleepBlend'
 import { CandlestickRx } from './pages/treatments/CandlestickRx'
@@ -52,6 +53,7 @@ export default function App() {
             <Route path="treatments/mots-c" element={<MotsC />} />
             <Route path="treatments/womens-hrt" element={<WomensHrt />} />
             <Route path="treatments/trt" element={<Trt />} />
+            <Route path="treatments/modafinil" element={<Modafinil />} />
             <Route path="treatments/mic-b12" element={<MicB12 />} />
             <Route path="treatments/sleep-blend" element={<SleepBlend />} />
             <Route path="treatments/candlestick-rx" element={<CandlestickRx />} />

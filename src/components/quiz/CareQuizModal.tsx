@@ -11,6 +11,7 @@ const GOAL_BY_CATEGORY: Record<TreatmentCategory, FunnelGoal> = {
   sleep: 'sleep',
   'sexual-health': 'sexual-health',
   hormone: 'hormone',
+  cognitive: 'cognitive',
 }
 
 const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
@@ -43,6 +44,11 @@ const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
     id: 'hormone',
     label: 'Balance my hormones',
     hint: "Testosterone (TRT) for men and Women's HRT",
+  },
+  {
+    id: 'cognitive',
+    label: 'Stay awake and alert during the day',
+    hint: 'Modafinil',
   },
 ]
 

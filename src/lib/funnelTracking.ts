@@ -1,4 +1,4 @@
-export type FunnelGoal = 'weight' | 'peptide' | 'anti-aging' | 'sexual-health' | 'sleep' | 'hormone'
+export type FunnelGoal = 'weight' | 'peptide' | 'anti-aging' | 'sexual-health' | 'sleep' | 'hormone' | 'cognitive'
 
 export type FunnelTracking = {
   from: string
