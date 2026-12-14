@@ -20,7 +20,7 @@ export function withSalesPrefix(pathname: string, slug: string): string {
 
 /**
  * Build a funnel URL with CTA tracking.
- * Incoming query params are forwarded, except `from`, which always comes from this CTA.
+ * Incoming query params are forwarded, except `from` (always set by this CTA) and `quiz` (site-only).
  * `utm_source`, `utm_content`, and an explicit `goal` overwrite any incoming values.
  */
 export function buildFunnelUrl(
@@ -35,7 +35,7 @@ export function buildFunnelUrl(
   )
 
   incoming.forEach((value, key) => {
-    if (key === 'from') return
+    if (key === 'from' || key === 'quiz') return
     params.append(key, value)
   })
 

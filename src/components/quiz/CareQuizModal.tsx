@@ -53,7 +53,7 @@ const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
 ]
 
 export function CareQuizModal() {
-  const { isOpen, source, closeQuiz } = useCareQuiz()
+  const { isOpen, source, startCategory, closeQuiz } = useCareQuiz()
   const titleId = useId()
   const [step, setStep] = useState<'goal' | 'treatment' | 'result'>('goal')
   const [categoryId, setCategoryId] = useState<TreatmentCategory | null>(null)
@@ -67,6 +67,19 @@ export function CareQuizModal() {
       return
     }
 
+    // Opened from a ?quiz=<category> link: skip straight to that category.
+    if (startCategory) {
+      const items = TREATMENTS.filter((item) => item.category === startCategory)
+      setCategoryId(startCategory)
+      if (items.length === 1) {
+        setTreatmentSlug(items[0].slug)
+        setStep('result')
+      } else {
+        setTreatmentSlug(null)
+        setStep('treatment')
+      }
+    }
+
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeQuiz()
     }
@@ -77,7 +90,7 @@ export function CareQuizModal() {
       document.removeEventListener('keydown', onKey)
       document.body.style.overflow = prev
     }
-  }, [isOpen, closeQuiz])
+  }, [isOpen, startCategory, closeQuiz])
 
   const section = TREATMENT_SECTIONS.find((item) => item.id === categoryId) ?? null
   const matches = categoryId ? TREATMENTS.filter((item) => item.category === categoryId) : []

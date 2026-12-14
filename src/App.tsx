@@ -4,6 +4,7 @@ import { PolicyShell } from './components/layout/PolicyShell'
 import { ScrollToTop } from './components/layout/ScrollToTop'
 import { CareQuizProvider } from './components/quiz/CareQuizContext'
 import { CareQuizModal } from './components/quiz/CareQuizModal'
+import { QuizUrlTrigger } from './components/quiz/QuizUrlTrigger'
 import { About } from './pages/About'
 import { AiUsePolicy } from './pages/AiUsePolicy'
 import { Contact } from './pages/Contact'
@@ -37,6 +38,7 @@ export default function App() {
     <BrowserRouter>
       <CareQuizProvider>
         <ScrollToTop />
+        <QuizUrlTrigger />
         <Routes>
           <Route element={<Layout />}>
             <Route index element={<Home />} />
