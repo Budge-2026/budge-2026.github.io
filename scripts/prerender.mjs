@@ -87,6 +87,11 @@ try {
     await new Promise((r) => setTimeout(r, 400))
 
     const finalPath = normalize(new URL(page.url()).pathname)
+    // Tag scripts injected at run time (Meta Pixel's fbevents.js) are added again by the page
+    // itself in the browser; keep them out of the saved HTML so they don't load twice.
+    await page.evaluate(() => {
+      document.querySelectorAll('script[src*="connect.facebook.net"]').forEach((s) => s.remove())
+    })
     const info = await page.evaluate(() => ({
       notFound: [...document.querySelectorAll('h1')].some((h) => h.textContent?.trim() === 'Page not found'),
       links: [...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href') || ''),
