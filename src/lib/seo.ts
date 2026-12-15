@@ -4,12 +4,11 @@ import { BRAND_NAME, TREATMENTS, type Treatment } from '../constants/brand'
 export const SITE_URL = 'https://www.budgerx.com'
 
 /**
- * Spanish site address served by Weglot, e.g. 'https://es.budgerx.com'.
- * Leave empty until the Spanish subdomain is connected in Weglot and Cloudflare;
- * once set, every page gets hreflang links (en / es / x-default) and the sitemap
- * lists both languages.
+ * Spanish site address served by Weglot (Latin American Spanish, CNAME in Cloudflare).
+ * Every page gets hreflang links (en / es-419 / x-default) and the sitemap lists both
+ * languages. Leave empty to turn this off.
  */
-export const SPANISH_SITE_URL = ''
+export const SPANISH_SITE_URL = 'https://esla.budgerx.com'
 
 export type PageMeta = {
   title: string

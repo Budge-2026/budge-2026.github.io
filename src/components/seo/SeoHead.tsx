@@ -51,7 +51,13 @@ export function SeoHead() {
     if (SELF_MANAGED_PATHS.some((prefix) => p.startsWith(prefix))) return
 
     const m = getPageMeta(p)
-    const url = canonicalUrl(p)
+    // On the Spanish address (served by Weglot) the page is its own canonical, not www.
+    const onSpanish =
+      !!SPANISH_SITE_URL &&
+      typeof window !== 'undefined' &&
+      window.location.hostname === new URL(SPANISH_SITE_URL).hostname
+    const enUrl = canonicalUrl(p)
+    const url = onSpanish ? canonicalUrl(p, SPANISH_SITE_URL) : enUrl
     document.title = m.title
     meta('name', 'description', m.description)
     link('canonical', url)
@@ -65,9 +71,9 @@ export function SeoHead() {
     meta('name', 'twitter:card', 'summary_large_image')
 
     if (SPANISH_SITE_URL) {
-      link('alternate', url, 'en')
-      link('alternate', canonicalUrl(p, SPANISH_SITE_URL), 'es')
-      link('alternate', url, 'x-default')
+      link('alternate', enUrl, 'en')
+      link('alternate', canonicalUrl(p, SPANISH_SITE_URL), 'es-419')
+      link('alternate', enUrl, 'x-default')
     }
 
     document.head.querySelectorAll('script[data-seo-jsonld]').forEach((s) => s.remove())

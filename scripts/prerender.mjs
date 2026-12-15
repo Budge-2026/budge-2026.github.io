@@ -132,7 +132,7 @@ const sitemapRoutes = [...rendered.keys()].filter((r) => !NOT_IN_SITEMAP.some((r
 const entries = sitemapRoutes.map((r) => {
   const alt = es
     ? `\n    <xhtml:link rel="alternate" hreflang="en" href="${urlFor(SITE_URL, r)}"/>` +
-      `\n    <xhtml:link rel="alternate" hreflang="es" href="${urlFor(es, r)}"/>` +
+      `\n    <xhtml:link rel="alternate" hreflang="es-419" href="${urlFor(es, r)}"/>` +
       `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${urlFor(SITE_URL, r)}"/>`
     : ''
   return `  <url>\n    <loc>${urlFor(SITE_URL, r)}</loc>\n    <lastmod>${today}</lastmod>${alt}\n  </url>`
@@ -142,7 +142,7 @@ const esEntries = es
       (r) =>
         `  <url>\n    <loc>${urlFor(es, r)}</loc>\n    <lastmod>${today}</lastmod>` +
         `\n    <xhtml:link rel="alternate" hreflang="en" href="${urlFor(SITE_URL, r)}"/>` +
-        `\n    <xhtml:link rel="alternate" hreflang="es" href="${urlFor(es, r)}"/>` +
+        `\n    <xhtml:link rel="alternate" hreflang="es-419" href="${urlFor(es, r)}"/>` +
         `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${urlFor(SITE_URL, r)}"/>\n  </url>`,
     )
   : []
