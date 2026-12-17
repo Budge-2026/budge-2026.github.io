@@ -18,7 +18,7 @@ const GOAL_OPTIONS: { id: TreatmentCategory; label: string; hint: string }[] = [
   {
     id: 'weight-loss',
     label: 'Support my metabolism / weight goals',
-    hint: 'Semaglutide and tirzepatide',
+    hint: 'Semaglutide and tirzepatide (injections or oral tablets)',
   },
   {
     id: 'anti-aging',

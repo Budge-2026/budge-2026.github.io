@@ -36,6 +36,7 @@ export const PLACEHOLDERS = {
   sleepBlendFunnelUrl: 'https://try.budgerx.com/f/teepteeps',
   motsCFunnelUrl: 'https://try.budgerx.com/f/mots-c?purchase_type=subscription',
   womensHrtFunnelUrl: 'https://try.budgerx.com/f/womens-hrt',
+  oralGlp1FunnelUrl: 'https://try.budgerx.com/f/oral-weight-loss',
   trtFunnelUrl: 'https://try.budgerx.com/f/trt1',
   modafinilFunnelUrl: 'https://try.budgerx.com/f/modafanil',
 } as const
@@ -143,6 +144,32 @@ export const TREATMENTS: Treatment[] = [
     image: '/img/product-tirz.png',
     vialImage: '/img/vial-tirz.svg',
     startingPrice: 149,
+    priceLabel: 'Starting at',
+  },
+  {
+    slug: 'oral-semaglutide',
+    name: 'Oral Semaglutide',
+    tagline: 'GLP-1 therapy in a once-daily dissolving tablet, prescribed when clinically appropriate',
+    description:
+      'Compounded semaglutide oral tablets for metabolic support, with no injections. Reviewed by an independent licensed provider and filled by a licensed U.S. pharmacy when appropriate.',
+    pageHref: '/treatments/oral-semaglutide',
+    ctaUrl: PLACEHOLDERS.oralGlp1FunnelUrl,
+    category: 'weight-loss',
+    image: '/img/product-oral-sema.png',
+    startingPrice: 179,
+    priceLabel: 'Starting at',
+  },
+  {
+    slug: 'oral-tirzepatide',
+    name: 'Oral Tirzepatide',
+    tagline: 'Dual-action GLP-1/GIP therapy in a once-daily dissolving tablet, prescribed when clinically appropriate',
+    description:
+      'Compounded tirzepatide oral tablets for dual-pathway metabolic care, with no injections. Clinician judgment first, discreet pharmacy fulfillment when prescribed.',
+    pageHref: '/treatments/oral-tirzepatide',
+    ctaUrl: PLACEHOLDERS.oralGlp1FunnelUrl,
+    category: 'weight-loss',
+    image: '/img/product-oral-tirz.png',
+    startingPrice: 199,
     priceLabel: 'Starting at',
   },
   {

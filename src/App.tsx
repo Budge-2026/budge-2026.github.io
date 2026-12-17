@@ -29,6 +29,8 @@ import { Bpc157 } from './pages/treatments/Bpc157'
 import { MotsC } from './pages/treatments/MotsC'
 import { WomensHrt } from './pages/treatments/WomensHrt'
 import { Trt } from './pages/treatments/Trt'
+import { OralSemaglutide } from './pages/treatments/OralSemaglutide'
+import { OralTirzepatide } from './pages/treatments/OralTirzepatide'
 import { Modafinil } from './pages/treatments/Modafinil'
 import { MicB12 } from './pages/treatments/MicB12'
 import { SleepBlend } from './pages/treatments/SleepBlend'
@@ -49,6 +51,8 @@ export default function App() {
             <Route path="treatments" element={<Treatments />} />
             <Route path="treatments/semaglutide" element={<Semaglutide />} />
             <Route path="treatments/tirzepatide" element={<Tirzepatide />} />
+            <Route path="treatments/oral-semaglutide" element={<OralSemaglutide />} />
+            <Route path="treatments/oral-tirzepatide" element={<OralTirzepatide />} />
             <Route path="treatments/nad" element={<Nad />} />
             <Route path="treatments/sermorelin" element={<Sermorelin />} />
             <Route path="treatments/glutathione" element={<Glutathione />} />
