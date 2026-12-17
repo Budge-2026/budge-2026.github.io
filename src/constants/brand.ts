@@ -156,8 +156,7 @@ export const TREATMENTS: Treatment[] = [
     ctaUrl: PLACEHOLDERS.oralGlp1FunnelUrl,
     category: 'weight-loss',
     image: '/img/product-oral-sema.png',
-    startingPrice: 179,
-    priceLabel: 'Starting at',
+    startingPrice: 195.95,
   },
   {
     slug: 'oral-tirzepatide',
@@ -169,8 +168,7 @@ export const TREATMENTS: Treatment[] = [
     ctaUrl: PLACEHOLDERS.oralGlp1FunnelUrl,
     category: 'weight-loss',
     image: '/img/product-oral-tirz.png',
-    startingPrice: 199,
-    priceLabel: 'Starting at',
+    startingPrice: 299.97,
   },
   {
     slug: 'nad',
