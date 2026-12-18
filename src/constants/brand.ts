@@ -15,6 +15,7 @@ export const BRAND_COLORS = {
 
 export const PLACEHOLDERS = {
   legalEntity: 'Budge Collinson LLC DBA BudgeRx',
+  legalName: 'Budge Collinson LLC',
   entityType: 'Florida limited liability company',
   jurisdiction: 'Florida',
   supportEmail: 'team@budgerx.com',

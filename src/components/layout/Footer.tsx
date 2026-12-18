@@ -20,6 +20,10 @@ export function Footer() {
               {BRAND_MOTTO} {BRAND_NAME} connects you with independent licensed providers for
               premium, personalized telehealth — discreet delivery and ongoing support included.
             </p>
+            <p className="footer-company">
+              {BRAND_NAME} is owned and operated by <strong>{PLACEHOLDERS.legalName}</strong>, a{' '}
+              {PLACEHOLDERS.entityType}.
+            </p>
           </div>
 
           <div className="footer-col">

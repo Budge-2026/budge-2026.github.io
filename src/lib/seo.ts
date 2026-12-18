@@ -1,4 +1,4 @@
-import { BRAND_NAME, TREATMENTS, type Treatment } from '../constants/brand'
+import { BRAND_NAME, PLACEHOLDERS, TREATMENTS, type Treatment } from '../constants/brand'
 
 /** Live site address (no trailing slash). */
 export const SITE_URL = 'https://www.budgerx.com'
@@ -108,7 +108,10 @@ const ORGANIZATION = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: BRAND_NAME,
+  legalName: PLACEHOLDERS.legalName,
   url: `${SITE_URL}/`,
+  email: PLACEHOLDERS.supportEmail,
+  telephone: PLACEHOLDERS.supportPhone,
   logo: `${SITE_URL}/apple-touch-icon.png`,
   slogan: 'Better Medicine. Better Living.',
 }

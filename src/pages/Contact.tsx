@@ -37,6 +37,12 @@ export function Contact() {
                 <h2 className="text-sm font-semibold uppercase tracking-wider text-brand">Hours</h2>
                 <p className="mt-2 text-muted">{PLACEHOLDERS.supportHours}</p>
               </div>
+              <div>
+                <h2 className="text-sm font-semibold uppercase tracking-wider text-brand">Company</h2>
+                <p className="mt-2 text-muted">
+                  {PLACEHOLDERS.legalName} (DBA {BRAND_NAME}), a {PLACEHOLDERS.entityType}
+                </p>
+              </div>
             </div>
           </SiteCard>
 

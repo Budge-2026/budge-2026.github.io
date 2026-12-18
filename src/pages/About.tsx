@@ -1,4 +1,4 @@
-import { BRAND_MOTTO, BRAND_NAME } from '../constants/brand'
+import { BRAND_MOTTO, BRAND_NAME, PLACEHOLDERS } from '../constants/brand'
 import { PageHero } from '../components/ui/PageHero'
 
 export function About() {
@@ -81,7 +81,8 @@ export function About() {
                 Hamilton.
               </p>
               <p>
-                Today, Collinson leads {BRAND_NAME} as a premium telehealth wellness platform,
+                Today, Collinson leads {BRAND_NAME}, owned and operated by {PLACEHOLDERS.legalName},
+                as a premium telehealth wellness platform,
                 offering curated therapies designed to enhance performance, accelerate recovery, and
                 reduce inflammation — better medicine that supports better living.
               </p>

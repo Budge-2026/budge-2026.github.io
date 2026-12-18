@@ -927,8 +927,19 @@ h3 { font-size: 1.35rem; line-height: 1.2; }
   flex-wrap: wrap;
 }
 .footer-bottom small {
-  color: rgba(255, 255, 255, 0.4);
-  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.95rem;
+}
+/* Legal company name, readable for people and for automated business checks (e.g. Meta verification) */
+.footer-brand p.footer-company {
+  margin-top: 1rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.85);
+}
+.footer-brand p.footer-company strong {
+  color: #ffffff;
+  font-weight: 600;
 }
 .footer-bottom .legal a {
   font-size: 0.82rem;
