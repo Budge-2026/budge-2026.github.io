@@ -41,7 +41,7 @@ export function StickyEligibilityBar() {
     >
       <div className="mx-auto flex max-w-[440px] items-center justify-between gap-2.5 rounded-full border border-[#001848]/10 bg-white/95 py-2 pr-2 pl-4 shadow-[0_10px_28px_rgba(0,24,72,0.18)] backdrop-blur-md">
         <p className="min-w-0 text-[12px] leading-tight font-semibold text-[#001848] sm:text-[13px]">
-          Tirzepatide · From $149/mo
+          Tirzepatide · From $199/mo
           <span className="mt-0.5 block font-medium text-[#475569]">(No Club Fees)</span>
         </p>
         <a

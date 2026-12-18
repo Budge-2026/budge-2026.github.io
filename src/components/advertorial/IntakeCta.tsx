@@ -4,7 +4,7 @@ export type CtaPosition = 'header' | 'early' | 'matrix' | 'bottom' | 'sticky'
 
 export const ADVERTORIAL_INTAKE_URL = 'https://try.budgerx.com/f/prescription-weightloss-offer-v5'
 
-export const BUTTON_LABEL = 'Compounded Tirzepatide for $149 a month →'
+export const BUTTON_LABEL = 'Compounded Tirzepatide for $199 a month →'
 
 const TRUST_LINES = [
   'Takes 3 minutes online · No video call required in most cases',
@@ -19,7 +19,7 @@ type IntakeCtaProps = {
 export function IntakeCta({ position }: IntakeCtaProps) {
   const href = useFunnelHref(ADVERTORIAL_INTAKE_URL, {
     from: `advertorial-tirzepatide-${position}`,
-    label: 'Compounded Tirzepatide for $149 a month',
+    label: 'Compounded Tirzepatide for $199 a month',
     goal: 'weight',
   })
 

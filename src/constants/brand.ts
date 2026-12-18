@@ -130,7 +130,7 @@ export const TREATMENTS: Treatment[] = [
     category: 'weight-loss',
     image: '/img/product-sema.png',
     vialImage: '/img/vial-sema.svg',
-    startingPrice: 79,
+    startingPrice: 149,
     priceLabel: 'Starting at',
   },
   {
@@ -144,7 +144,7 @@ export const TREATMENTS: Treatment[] = [
     category: 'weight-loss',
     image: '/img/product-tirz.png',
     vialImage: '/img/vial-tirz.svg',
-    startingPrice: 149,
+    startingPrice: 199,
     priceLabel: 'Starting at',
   },
   {

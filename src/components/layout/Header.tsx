@@ -38,7 +38,7 @@ export function Header() {
   return (
     <>
       <div className="topbar">
-        Lowest price ever on Tirzepatide — starting at $149/mo ·{' '}
+        Lowest price ever on Tirzepatide — starting at $199/mo ·{' '}
         <QuizCta className="topbar-quiz-link" from={topbarFrom}>
           Get started
         </QuizCta>

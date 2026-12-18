@@ -42,7 +42,7 @@ const COMPARISON_ROWS = [
     label: 'Typical monthly price',
     retail: 'About $1,000–$1,300 cash list for Mounjaro or Zepbound without coverage',
     competitors: 'A low advertised fee, then a separate medication bill',
-    budgerx: 'Compounded tirzepatide from $149/mo',
+    budgerx: 'Compounded tirzepatide from $199/mo',
   },
   {
     label: 'Membership fee',
@@ -120,7 +120,7 @@ const FAQS = [
   {
     question: 'What does BudgeRx charge for compounded tirzepatide?',
     answer:
-      'Compounded tirzepatide through BudgeRx starts at $149 per month. There is no separate membership fee. Your clinician determines the dose. The price you see at intake is the price for the program you are offered — confirm the amount on the intake screen before you pay.',
+      'Compounded tirzepatide through BudgeRx starts at $199 per month. There is no separate membership fee. Your clinician determines the dose. The price you see at intake is the price for the program you are offered — confirm the amount on the intake screen before you pay.',
   },
   {
     question: 'Do I have to prepay for a year?',
@@ -177,7 +177,7 @@ function ArticleDate({ className = 'text-[#64748B]' }: { className?: string }) {
 export function TirzepatideAdvertorial() {
   const headerHref = useFunnelHref(ADVERTORIAL_INTAKE_URL, {
     from: 'advertorial-tirzepatide-header',
-    label: 'Check Your Eligibility for $149/mo Tirzepatide',
+    label: 'Check Your Eligibility for $199/mo Tirzepatide',
     goal: 'weight',
   })
 
@@ -188,7 +188,7 @@ export function TirzepatideAdvertorial() {
     document.title = 'Compounded Tirzepatide, Reviewed — The Metabolic Health Dispatch'
     meta?.setAttribute(
       'content',
-      'A BudgeRx advertorial on physician-prescribed compounded tirzepatide: brand-name cash prices, compounded-market traps, and a 3-minute eligibility intake. From $149/mo. Not FDA-approved. All 50 states.',
+      'A BudgeRx advertorial on physician-prescribed compounded tirzepatide: brand-name cash prices, compounded-market traps, and a 3-minute eligibility intake. From $199/mo. Not FDA-approved. All 50 states.',
     )
     return () => {
       document.title = previousTitle
@@ -221,7 +221,7 @@ export function TirzepatideAdvertorial() {
             data-cta-position="header"
             className="inline-flex shrink-0 items-center justify-center rounded-lg bg-[#059669] px-3.5 py-2.5 text-center text-[13px] leading-snug font-bold text-white hover:bg-[#047857] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4 sm:text-[15px]"
           >
-            Check Your Eligibility for $149/mo Tirzepatide →
+            Check Your Eligibility for $199/mo Tirzepatide →
           </a>
         </div>
         <div className="h-[3px] bg-[#C4A35A]" />
@@ -232,7 +232,7 @@ export function TirzepatideAdvertorial() {
             Sponsored report · {BRAND_NAME}
           </p>
           <h1 className={`${SERIF} mt-3 text-[32px] leading-[1.18] font-bold text-white sm:text-[40px]`}>
-            Brand-name tirzepatide can run $1,200 a month. A clinician-reviewed compounded option starts at $149.
+            Brand-name tirzepatide can run $1,200 a month. A clinician-reviewed compounded option starts at $199.
           </h1>
           <p className={`${SERIF} mt-4 text-[19px] leading-snug text-[#E2E8F0] italic sm:text-[22px]`}>
             What dual-action GLP-1/GIP therapy is, where the compounded market cuts corners, and what a
@@ -257,9 +257,9 @@ export function TirzepatideAdvertorial() {
           </p>
           <ul className="mt-4 space-y-3 text-[16px] leading-snug md:text-[17px]">
             <li>
-              <strong className="text-[#001848]">$1,200 retail vs. from $149.</strong> Cash prices for
+              <strong className="text-[#001848]">$1,200 retail vs. from $199.</strong> Cash prices for
               brand-name Mounjaro and Zepbound often land near $1,000–$1,300 a month without coverage.
-              Compounded tirzepatide through {BRAND_NAME} starts at $149 a month.
+              Compounded tirzepatide through {BRAND_NAME} starts at $199 a month.
             </li>
             <li>
               <strong className="text-[#001848]">Patient-specific pharmacy, not a grey-market vial.</strong>{' '}
@@ -462,7 +462,7 @@ export function TirzepatideAdvertorial() {
           </p>
           <p>
             By eliminating the middle layers, corporate sales teams, and venture capital bloat,{' '}
-            {BRAND_NAME} made compounded tirzepatide accessible starting at $149 a month, with zero
+            {BRAND_NAME} made compounded tirzepatide accessible starting at $199 a month, with zero
             membership fees and zero 12-month lock-in contracts. Compounded tirzepatide is prepared for
             an individual patient and is not an FDA-approved drug.
           </p>
@@ -479,7 +479,7 @@ export function TirzepatideAdvertorial() {
             the receipt.
           </p>
           <p>
-            That is the {BRAND_NAME} model for compounded tirzepatide. The program starts at $149 a
+            That is the {BRAND_NAME} model for compounded tirzepatide. The program starts at $199 a
             month, with no membership fee and no year-long prepay. You complete a secure intake — about
             three minutes for most people. A clinician in the {CLINICAL_PROVIDER.name} network reviews
             it. If they prescribe, {FULFILLMENT_PHARMACY.name} or another licensed U.S. pharmacy fills
@@ -631,7 +631,7 @@ export function TirzepatideAdvertorial() {
             that goes dark.
           </p>
           <p>
-            {BRAND_NAME} is a narrower offer. Compounded tirzepatide from $149 a month. No membership
+            {BRAND_NAME} is a narrower offer. Compounded tirzepatide from $199 a month. No membership
             fee. A clinician at {CLINICAL_PROVIDER.name} decides. A licensed pharmacy, including{' '}
             {FULFILLMENT_PHARMACY.name}, fills only if that clinician prescribes. The medication is not
             FDA-approved. Results vary. The intake takes about three minutes, and it is the only way to
