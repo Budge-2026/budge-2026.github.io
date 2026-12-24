@@ -87,11 +87,11 @@ try {
     await new Promise((r) => setTimeout(r, 400))
 
     const finalPath = normalize(new URL(page.url()).pathname)
-    // Tag scripts injected at run time (Meta Pixel's fbevents.js, Clarity) are added again by the page
+    // Tag scripts injected at run time (Tracklution's script-dynamic.js) are added again by the page
     // itself in the browser; keep them out of the saved HTML so they don't load twice.
     await page.evaluate(() => {
       document
-        .querySelectorAll('script[src*="connect.facebook.net"], script[src*="clarity.ms"]')
+        .querySelectorAll('script[src*="tralut.budgerx.com"], script[src*="trlution.com"], script[src*="connect.facebook.net"], script[src*="widgets.leadconnectorhq.com"]')
         .forEach((s) => s.remove())
     })
     const info = await page.evaluate(() => ({

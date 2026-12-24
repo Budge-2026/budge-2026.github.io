@@ -268,7 +268,7 @@ export const TREATMENTS: Treatment[] = [
     pageHref: '/treatments/sleep-blend',
     ctaUrl: PLACEHOLDERS.sleepBlendFunnelUrl,
     category: 'sleep',
-    startingPrice: 83,
+    startingPrice: 99,
     priceLabel: 'Starting at',
     image: '/img/product-sleep-blend.png',
   },

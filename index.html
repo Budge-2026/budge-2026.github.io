@@ -9,18 +9,24 @@
       gtag('js', new Date());
       gtag('config', 'G-X1K83FTMK8');
     </script>
-    <!-- Meta Pixel: BudgeRx ads (ScaleClinics), pixel 1843007960067200 -->
+    <!-- Tracklution: server-side conversion tracking (Growing Pains Marketing), container LS-55366556-5.
+         Replaces the old Meta Pixel; Tracklution sends conversions to Meta. Route-change PageViews: src/components/tracking/TracklutionPageView.tsx -->
     <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '1843007960067200');
-      fbq('track', 'PageView');
+      !function(t,l,r,o,c,k,s)
+      {if(t.tlq)return;c=t.tlq=function(){c.callMethod?
+          c.callMethod(arguments):c.queue.push(arguments)};
+          if(!t._tlq)t._tlq=c;c.push=c;c.loaded=!0;c.version='1.0';c.src=o;
+          c.queue=[];k=l.createElement(r);k.async=!0;c.pd = false;c.tools = null;
+          k.src=o;s=l.getElementsByTagName(r)[0];
+          s.parentNode.insertBefore(k,s);k.onerror=function(){
+          o='https://main-73447.trlution.com/js/script-dynamic.js?k=LS-55366556-5&m=man&version=1798120228100';
+          t._tlq.src=o;k=l.createElement(r);k.async=!0;k.src=o;
+          s.parentNode.insertBefore(k, s)
+          }}(window,document,'script',
+          'https://tralut.budgerx.com/js/script-dynamic.js?k=LS-55366556-5&m=man&version=1798120228100')
+
+      tlq('init', 'LS-55366556-5');
+      tlq('track', 'PageView');
     </script>
     <meta charset="UTF-8" />
     <link rel="stylesheet" href="/fonts/fonts.css" />
@@ -48,7 +54,6 @@
     </script>
   </head>
   <body>
-    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1843007960067200&ev=PageView&noscript=1" alt="" /></noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
